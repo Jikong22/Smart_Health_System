@@ -244,3 +244,28 @@ td {
   align-items: center;
   z-index: 9999;
 }
+
+
+
+
+
+
+
+/*점검용코드*/
+
+.maintenance-mode {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85); /* 어둡게 덮기 */
+  backdrop-filter: blur(70px);   /* 배경 흐리게 */
+  z-index: 9999;                 /* 최상단 배치 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.maintenance-content h1 { font-size: 3rem; margin-bottom: 10px; }
+.maintenance-content p { font-size: 1.5rem; line-height: 1.6; opacity: 0.9; }
+.maintenance-time { margin-top: 20px; font-weight: bold; color: var(--ios-blue); }
